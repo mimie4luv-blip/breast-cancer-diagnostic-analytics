@@ -41,6 +41,10 @@ This project explores breast cancer diagnostic data using Power BI dashboards an
 * Tumour characteristics helped distinguish diagnosis groups
 * Healthcare analytics improved interpretation of complex clinical data
 
+## Live Power BI Dashboard
+
+[Click Here to View the Dashboard](https://app.powerbi.com/links/XLF0QEmmx_?ctid=eee6bc9a-4fbd-4dfa-a97d-e7319f62dc03&pbi_source=linkShare&bookmarkGuid=1095e852-30b3-45e3-baf3-bf8cb88c6083)
+
 ---
 
 ## Files Included
